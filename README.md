@@ -1,4 +1,4 @@
-### Hi, I'm Tendo 👋
+### Hi, I'm Tendo Mwendwa 👋
 Software Developer
 
 ## GitHub Stats
